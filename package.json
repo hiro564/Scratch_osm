@@ -1,0 +1,33 @@
+{
+  "name": "scratch-osm",
+  "version": "1.0.0",
+  "description": "OpenStreetMap extension for Scratch 3.0 - Display maps and convert coordinates",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/Scratch_OSM.git"
+  },
+  "keywords": [
+    "scratch",
+    "scratch3",
+    "extension",
+    "openstreetmap",
+    "osm",
+    "map",
+    "geography",
+    "coordinates",
+    "education"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/Scratch_OSM/issues"
+  },
+  "homepage": "https://github.com/yourusername/Scratch_OSM#readme",
+  "peerDependencies": {
+    "scratch-vm": "^0.2.0"
+  }
+}
